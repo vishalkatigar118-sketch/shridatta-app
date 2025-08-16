@@ -1,0 +1,14 @@
+
+.App {
+  font-family: Arial, sans-serif;
+  background-color: #f9fff9;
+  min-height: 100vh;
+}
+button {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.9;
+}
